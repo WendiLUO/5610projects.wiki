@@ -6,6 +6,6 @@
 *[Flow of Webpage](https://github.com/WendiLUO/5610projects/wiki/Flow-of-Webpage)
 *[Stack](https://github.com/WendiLUO/5610projects/wiki/Stack)
 *[Database Schema](https://github.com/WendiLUO/5610projects/wiki/Database-Schema)
-*[Highlights](https://github.com/WendiLUO/5610projects/wiki/Flow-of-Webpage)
+*[Highlights](https://github.com/WendiLUO/5610projects/wiki/Highlights)
 *[Deliverables](https://github.com/WendiLUO/5610projects/wiki/Deliverables)
 *[Further Development](https://github.com/WendiLUO/5610projects/wiki/Further-Development)
