@@ -1,4 +1,4 @@
-Video:
+* Video:
 https://youtu.be/09Q1rWaOVig
-Heroku: 
+* Heroku: 
 https://shakepaw4.herokuapp.com/
